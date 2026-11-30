@@ -28,7 +28,7 @@
 <a href="https://github.com/aidock-ir-dev/aidock-fal-hafez"><img src="assets/tool-fal.jpg" alt="فال حافظ آی‌داک" width="100%"></a>
 <h3>🆕 <a href="https://github.com/aidock-ir-dev/aidock-fal-hafez">فال حافظ آی‌داک</a></h3>
 نیت کن، فالت با خط نستعلیق و دکلمه‌ی واقعی باز می‌شه. مخصوص شب یلدا.<br><br>
-• ۴۹۵ غزل با اعراب کامل، آفلاین · • تعبیر و دکلمه‌ی بیت‌به‌بیت از گنجور<br>• ۴ تم: یلدا، لاجورد، مینیاتور، شب شمع · • خروجی عکس و ویدیوی استوری با صدای دکلمه<br><br>
+• ۴۹۵ غزل با اعراب کامل، آفلاین<br>• تعبیر و دکلمه‌ی بیت‌به‌بیت از گنجور<br>• ۴ تم: یلدا، لاجورد، مینیاتور، شب شمع<br>• خروجی عکس و ویدیوی استوری با صدای دکلمه<br><br>
 <a href="https://github.com/aidock-ir-dev/aidock-fal-hafez/archive/refs/heads/main.zip">⬇️ دانلود</a> · <a href="https://github.com/aidock-ir-dev/aidock-fal-hafez">📖 راهنما</a>
 </td>
 </tr>
