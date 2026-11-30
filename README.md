@@ -24,33 +24,23 @@
 
 <table>
 <tr>
-<td width="55%" valign="middle"><a href="https://github.com/aidock-ir-dev/aidock-fal-hafez"><img src="assets/card-fal.jpg" alt="فال حافظ آی‌داک" width="100%"></a></td>
-<td width="45%" valign="middle">
-
-### 🆕 [فال حافظ آی‌داک](https://github.com/aidock-ir-dev/aidock-fal-hafez)
-نیت کن، فالت با خط نستعلیق و دکلمه‌ی واقعی باز می‌شه. مخصوص شب یلدا.
-
-- ۴۹۵ غزل با اعراب کامل، آفلاین
-- تعبیر فال و دکلمه‌ی بیت‌به‌بیت از گنجور
-- ۴ تم: یلدا، لاجورد، مینیاتور، شب شمع
-- خروجی عکس و ویدیوی استوری با صدای دکلمه
-
-[⬇️ دانلود](https://github.com/aidock-ir-dev/aidock-fal-hafez/archive/refs/heads/main.zip) · [📖 راهنما](https://github.com/aidock-ir-dev/aidock-fal-hafez)
-
+<td colspan="2" valign="top">
+<a href="https://github.com/aidock-ir-dev/aidock-fal-hafez"><img src="assets/tool-fal.jpg" alt="فال حافظ آی‌داک" width="100%"></a>
+<h3>🆕 <a href="https://github.com/aidock-ir-dev/aidock-fal-hafez">فال حافظ آی‌داک</a></h3>
+نیت کن، فالت با خط نستعلیق و دکلمه‌ی واقعی باز می‌شه. مخصوص شب یلدا.<br><br>
+• ۴۹۵ غزل با اعراب کامل، آفلاین · • تعبیر و دکلمه‌ی بیت‌به‌بیت از گنجور<br>• ۴ تم: یلدا، لاجورد، مینیاتور، شب شمع · • خروجی عکس و ویدیوی استوری با صدای دکلمه<br><br>
+<a href="https://github.com/aidock-ir-dev/aidock-fal-hafez/archive/refs/heads/main.zip">⬇️ دانلود</a> · <a href="https://github.com/aidock-ir-dev/aidock-fal-hafez">📖 راهنما</a>
 </td>
 </tr>
-</table>
-
-<table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/aidock-ir-dev/aidock-prompt-builder"><img src="assets/card-prompt.jpg" alt="✨ پرامپت‌ساز آی‌داک" width="100%"></a>
+<a href="https://github.com/aidock-ir-dev/aidock-prompt-builder"><img src="assets/tool-prompt.jpg" alt="✨ پرامپت‌ساز آی‌داک" width="100%"></a>
 <h3><a href="https://github.com/aidock-ir-dev/aidock-prompt-builder">✨ پرامپت‌ساز آی‌داک</a></h3>
 فارسی انتخاب کن، پرامپت انگلیسی سینمایی تحویل بگیر.<br><br>• ۲۱ بخش و ۱۸۹ گزینه، با پیش‌نمایش زنده<br>• برای ChatGPT، Gemini، Midjourney، Kling و Veo<br><br>
 <a href="https://github.com/aidock-ir-dev/aidock-prompt-builder/archive/refs/heads/main.zip">⬇️ دانلود</a> · <a href="https://github.com/aidock-ir-dev/aidock-prompt-builder">📖 راهنما</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/aidock-ir-dev/aidock-mockup"><img src="assets/card-mockup.jpg" alt="📱 ماکاپ‌ساز آی‌داک" width="100%"></a>
+<a href="https://github.com/aidock-ir-dev/aidock-mockup"><img src="assets/tool-mockup.jpg" alt="📱 ماکاپ‌ساز آی‌داک" width="100%"></a>
 <h3><a href="https://github.com/aidock-ir-dev/aidock-mockup">📱 ماکاپ‌ساز آی‌داک</a></h3>
 عکس، گیف یا ویدیوت رو بذار توی قاب گوشی، لپ‌تاپ یا مرورگر.<br><br>• ۴۸ دستگاه آماده، زاویه، سایه و تیتر فارسی<br>• خروجی عکس تا 4K یا ویدیوی MP4<br><br>
 <a href="https://github.com/aidock-ir-dev/aidock-mockup/archive/refs/heads/main.zip">⬇️ دانلود</a> · <a href="https://github.com/aidock-ir-dev/aidock-mockup">📖 راهنما</a>
@@ -58,13 +48,13 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/aidock-ir-dev/aidock-palette"><img src="assets/card-palette.jpg" alt="🎨 رنگ‌یاب آی‌داک" width="100%"></a>
+<a href="https://github.com/aidock-ir-dev/aidock-palette"><img src="assets/tool-palette.jpg" alt="🎨 رنگ‌یاب آی‌داک" width="100%"></a>
 <h3><a href="https://github.com/aidock-ir-dev/aidock-palette">🎨 رنگ‌یاب آی‌داک</a></h3>
 پالت رنگ هر عکس، ویدیو یا گیف رو دربیار و با یه کلیک کپی کن.<br><br>• ۳ تا ۲۰ رنگ با اسم فارسی و درصد سهم<br>• پرامپت رنگ آماده برای ChatGPT و Midjourney<br><br>
 <a href="https://github.com/aidock-ir-dev/aidock-palette/archive/refs/heads/main.zip">⬇️ دانلود</a> · <a href="https://github.com/aidock-ir-dev/aidock-palette">📖 راهنما</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/aidock-ir-dev/aidock-chat-maker"><img src="assets/card-chat.jpg" alt="💬 چت‌ساز آی‌داک" width="100%"></a>
+<a href="https://github.com/aidock-ir-dev/aidock-chat-maker"><img src="assets/tool-chat.jpg" alt="💬 چت‌ساز آی‌داک" width="100%"></a>
 <h3><a href="https://github.com/aidock-ir-dev/aidock-chat-maker">💬 چت‌ساز آی‌داک</a></h3>
 ساخت ویدیوی چت برای ریلز و شورتس، مستقیم در مرورگر.<br><br>• ۳ سبک چت، زمان‌بندی پیام و «در حال نوشتن…»<br>• افکت صوتی، موزیک بدون کپی‌رایت، خروجی MP4<br><br>
 <a href="https://github.com/aidock-ir-dev/aidock-chat-maker/archive/refs/heads/main.zip">⬇️ دانلود</a> · <a href="https://github.com/aidock-ir-dev/aidock-chat-maker">📖 راهنما</a>
